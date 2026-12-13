@@ -35,6 +35,16 @@ featured: false
 links: 
  - name: DOI
    url: https://academic.oup.com/pnasnexus/article/5/5/pgag124/8691349
+ - name: The Guardian (2024)
+   url: https://www.theguardian.com/world/2024/oct/22/ruined-gaza-economy-un-report-israel
+ - name: UNCTAD
+   url: https://unctad.org/news/gazas-economy-collapsed-83-2024-pushing-all-23-million-people-poverty
+ - name: The Guardian (2025)
+   url: https://www.theguardian.com/world/2025/nov/25/rebuilding-human-made-abyss-gaza-un
+ - name: Il Fatto Quotidiano
+   url: https://www.ilfattoquotidiano.it/2026/05/29/il-collasso-economico-di-gaza-studiato-con-i-satelliti-e-la-luminosita-distrutto-il-75-delleconomia-della-striscia/8402318/
+ - name: Folha de S.Paulo
+   url: https://www1.folha.uol.com.br/mundo/2026/06/bombardeios-de-israel-em-gaza-causaram-perda-de-us-26-bilhoes-no-primeiro-ano-de-guerra-afirma-estudo.shtml
 # name: Latest Version
 #  url: img/Monopoly_Detection_EcologicalRegimes.pdf
 # url_pdf: 
