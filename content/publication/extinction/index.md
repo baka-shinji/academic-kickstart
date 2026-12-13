@@ -26,7 +26,7 @@ abstract: Understanding the relationship between a population’s probability of
 
 
 # Summary. An optional shortened abstract.
-summary: Nature Communications (2026)
+summary: Nature Communications (forthcoming)
 tags:
 
 - Source Themes
